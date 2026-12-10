@@ -1,0 +1,3 @@
+# Keep LF in the working copy on every OS. gofmt rewrites CRLF to LF, so a Windows
+# checkout with core.autocrlf on would otherwise make `gofmt -l .` list every file.
+* text=auto eol=lf

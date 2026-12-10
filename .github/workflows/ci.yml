@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+# the jobs only read the code, nothing here needs to write to the repo
+permissions:
+  contents: read
+
+# a newer push to the same branch or PR makes the older run pointless
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: test (go ${{ matrix.go }})
+    # Blacksmith runner, the same one the other ramufinds repos build on
+    runs-on: blacksmith-4vcpu-ubuntu-2404
+    strategy:
+      fail-fast: false
+      matrix:
+        # the minimum go.mod promises, and whatever is current
+        go: ["1.22", "stable"]
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-go@v7
+        with:
+          go-version: ${{ matrix.go }}
+          # standard library only: there's no go.sum to key a cache on
+          cache: false
+
+      # gofmt's output can shift between Go releases, so only the current one decides
+      - name: gofmt
+        if: matrix.go == 'stable'
+        run: |
+          unformatted="$(gofmt -l .)"
+          if [ -n "$unformatted" ]; then
+            echo "these files need gofmt:"
+            echo "$unformatted"
+            exit 1
+          fi
+
+      - name: go vet
+        run: go vet ./...
+
+      - name: go test
+        run: go test ./... -race

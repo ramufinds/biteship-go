@@ -18,6 +18,12 @@ How endpoint methods are tested here: the shared helpers, where the fixtures com
 - Placeholders the docs use for values (`<<FILE_URL>>`) stay as they are.
 - `TestFixturesAreValidJSON` fails on a fixture that doesn't parse.
 
+## CI
+
+- `.github/workflows/ci.yml` runs `go vet ./...` and `go test ./... -race` on Go 1.22 (the minimum in `go.mod`) and on the current release, for every pull request and every push to `master`. `gofmt -l .` runs on the current release only, since its output can shift between releases.
+- Raising the minimum Go version means changing `go.mod` and the matrix in that file together.
+- `.gitattributes` keeps LF in every working copy, so the gofmt check gives the same answer on Windows as in CI.
+
 ## Layout test
 
 - `layout_test.go` parses the package's own source and checks the CRUD sections of every resource file. The rule it enforces is in `endpoints.md`.
