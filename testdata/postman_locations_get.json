@@ -1,0 +1,22 @@
+{
+    "success": true,
+    "message": "Success",
+    "id": "5f0000000000000000000002",
+    "name": "Apotik Gambir",
+    "address": "Jl. Gambir Selatan no 5. Blok F 92. Jakarta Pusat.",
+    "note": "Dekat tulisan warung Bu Indah",
+    "coordinate": {
+        "latitude": -6.232123121,
+        "longitude": 102.22189911
+    },
+    "postal_code": 10110,
+    "contact_name": "Ahmad",
+    "contact_phone": "08123456789",
+    "connected_users": [],
+    "owned": true,
+    "status": "active",
+    "stores": [],
+    "created_at": "2026-11-08T14:34:31.058Z",
+    "updated_at": "2026-11-08T14:34:31.058Z",
+    "type": "origin"
+}
