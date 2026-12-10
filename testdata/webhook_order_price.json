@@ -1,0 +1,11 @@
+{
+    "cash_on_delivery_fee": 100000,
+    "courier_tracking_id": "ASjsd92Asd2d1ASdj91",
+    "courier_waybill_id": "Abc-123",
+    "event": "order.price",
+    "order_id": "ASjsd92Asd2d1ASdj91",
+    "price": 100000,
+    "proof_of_delivery_fee": 2000,
+    "shippment_fee": 10000,
+    "status": "picked"
+}

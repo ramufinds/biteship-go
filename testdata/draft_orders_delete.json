@@ -1,0 +1,108 @@
+{
+    "success": true,
+    "code": 20000000,
+    "message": "Draft order deleted.",
+    "object": "draft_order",
+    "id": "00000000-0000-4000-8000-000000000001",
+    "origin": {
+        "area_id": "IDNP6IDNC148IDND836IDZ12440",
+        "address": "Plaza Senayan, Jalan Asia Afrik...",
+        "note": "Deket pintu masuk STC",
+        "contact_name": "Amir",
+        "contact_phone": "081234567890",
+        "contact_email": null,
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        },
+        "province_name": "DKI Jakarta",
+        "city_name": "Jakarta Selatan",
+        "district_name": "Cilandak",
+        "postal_code": 12440,
+        "collection_method": null
+    },
+    "destination": {
+        "area_id": "IDNP6IDNC148IDND844IDZ12950",
+        "address": "Lebak Bulus MRT...",
+        "note": "Near the gas station",
+        "contact_name": "John Doe",
+        "contact_phone": "088888888888",
+        "contact_email": "johndoe@example.com",
+        "coordinate": {
+            "latitude": null,
+            "longitude": null
+        },
+        "province_name": "DKI Jakarta",
+        "city_name": "Jakarta Selatan",
+        "district_name": "Setia Budi",
+        "postal_code": 12950,
+        "proof_of_delivery": {
+            "use": false,
+            "fee": 0,
+            "note": null,
+            "link": null
+        },
+        "cash_on_delivery": {
+            "payment_method": null,
+            "amount": null,
+            "amount_currency": "IDR",
+            "note": null,
+            "type": null
+        }
+    },
+    "courier": {
+        "name": null,
+        "phone": null,
+        "company": null,
+        "type": null,
+        "link": null,
+        "tracking_id": null,
+        "waybill_id": null,
+        "insurance": {
+            "amount": 0,
+            "fee": 0,
+            "note": "",
+            "amount_currency": "IDR",
+            "fee_currency": "IDR"
+        },
+        "routing_code": null
+    },
+    "delivery": {
+        "type": "now",
+        "datetime": null,
+        "note": null,
+        "distance": null,
+        "distance_unit": "kilometer"
+    },
+    "extra": [],
+    "tags": [],
+    "metadata": null,
+    "items": [
+        {
+            "name": "Black L",
+            "description": "White Shirt",
+            "category": "fashion",
+            "value": 165000,
+            "currency": "IDR",
+            "quantity": 1,
+            "height": 10,
+            "width": 10,
+            "length": 10,
+            "weight": 200
+        }
+    ],
+    "currency": "IDR",
+    "tax_lines": [],
+    "price": null,
+    "status": "deleted",
+    "reference_id": "00000000-0000-4000-8000-000000000001",
+    "invoice_id": "INV-EXAMPLE-0001",
+    "user_id": "5f0000000000000000000005",
+    "order_id": null,
+    "created_at": "2026-11-02T09:18:23.811Z",
+    "updated_at": "2026-11-02T09:18:23.811Z",
+    "placed_at": "2026-11-02T09:18:23.811Z",
+    "ready_at": null,
+    "confirmed_at": null,
+    "deleted_at": "2026-11-02T09:33:47.489Z"
+}

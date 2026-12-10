@@ -1,0 +1,22 @@
+{
+    "success": true,
+    "message": "Order cancellation reasons successfully retrieved",
+    "cancellation_reasons": [
+        {
+            "code": "change_courier",
+            "reason": "Want to change courier"
+        },
+        {
+            "code": "pickup_delay",
+            "reason": "Pickup time too long"
+        },
+        {
+            "code": "change_address",
+            "reason": "Want to change address"
+        },
+        {
+            "code": "others",
+            "reason": "Order cancelled by merchant for other reason"
+        }
+    ]
+}

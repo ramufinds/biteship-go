@@ -1,0 +1,9 @@
+{
+    "success": true,
+    "message": "Order successfully deleted",
+    "object": "order",
+    "id": "5dd5a396248481164a225af4",
+    "status": "cancelled",
+    "cancellation_reason_code": "others",
+    "cancellation_reason": "Accidentally ordered"
+}

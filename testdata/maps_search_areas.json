@@ -1,0 +1,44 @@
+{
+    "success": true,
+    "areas": [
+        {
+            "id": "IDNP6IDNC148IDND843IDZ12250",
+            "name": "Pesanggrahan, Jakarta Selatan, DKI Jakarta. 12250",
+            "country_name": "Indonesia",
+            "country_code": "ID",
+            "administrative_division_level_1_name": "DKI Jakarta",
+            "administrative_division_level_1_type": "province",
+            "administrative_division_level_2_name": "Jakarta Selatan",
+            "administrative_division_level_2_type": "city",
+            "administrative_division_level_3_name": "Pesanggrahan",
+            "administrative_division_level_3_type": "district",
+            "postal_code": 12250
+        },
+        {
+            "id": "IDNP6IDNC148IDND843IDZ12260",
+            "name": "Pesanggrahan, Jakarta Selatan, DKI Jakarta. 12260",
+            "country_name": "Indonesia",
+            "country_code": "ID",
+            "administrative_division_level_1_name": "DKI Jakarta",
+            "administrative_division_level_1_type": "province",
+            "administrative_division_level_2_name": "Jakarta Selatan",
+            "administrative_division_level_2_type": "city",
+            "administrative_division_level_3_name": "Pesanggrahan",
+            "administrative_division_level_3_type": "district",
+            "postal_code": 12260
+        },
+        {
+            "id": "IDNP6IDNC148IDND843IDZ12270",
+            "name": "Pesanggrahan, Jakarta Selatan, DKI Jakarta. 12270",
+            "country_name": "Indonesia",
+            "country_code": "ID",
+            "administrative_division_level_1_name": "DKI Jakarta",
+            "administrative_division_level_1_type": "province",
+            "administrative_division_level_2_name": "Jakarta Selatan",
+            "administrative_division_level_2_type": "city",
+            "administrative_division_level_3_name": "Pesanggrahan",
+            "administrative_division_level_3_type": "district",
+            "postal_code": 12270
+        }
+    ]
+}

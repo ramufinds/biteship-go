@@ -1,0 +1,30 @@
+{
+  "origin_contact_name": "Amir",
+  "origin_contact_phone": "081234567890",
+  "origin_address": "Plaza Senayan, Jalan Asia Afrik...",
+  "origin_note": "Deket pintu masuk STC",
+  "origin_postal_code": 12440,
+  "destination_contact_name": "John Doe",
+  "destination_contact_phone": "088888888888",
+  "destination_contact_email": "johndoe@example.com",
+  "destination_address": "Lebak Bulus MRT...",
+  "destination_postal_code": 12950,
+  "destination_note": "Near the gas station",
+  "courier_company": "sicepat",
+  "courier_type": "reg",
+  "delivery_type": "now",
+  "order_note": "Please be careful",
+  "items": [
+    {
+      "name": "Black L",
+      "description": "White Shirt",
+      "category": "fashion",
+      "value": 165000,
+      "quantity": 1,
+      "height": 10,
+      "length": 10,
+      "weight": 200,
+      "width": 10
+    }
+  ]
+}

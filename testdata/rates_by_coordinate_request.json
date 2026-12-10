@@ -1,0 +1,19 @@
+{
+  "origin_latitude": -6.3031123,
+  "origin_longitude": 106.7794934999,
+  "destination_latitude": -6.2441792,
+  "destination_longitude": 106.783529,
+  "couriers": "grab,jne,tiki",
+  "items": [
+    {
+      "name": "Shoes",
+      "description": "Black colored size 45",
+      "value": 199000,
+      "length": 30,
+      "width": 15,
+      "height": 20,
+      "weight": 200,
+      "quantity": 2
+    }
+  ]
+}

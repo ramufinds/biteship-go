@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": "Reference id has already been used before. Please input other reference id",
+  "code": 40002060,
+  "details": {
+    "order_id": "660105377589b8dea565208b",
+    "waybill_id": "1028309128390",
+    "reference_id": "66010548c90b557a9e2dd7a4"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "origin_postal_code": 12440,
+  "destination_postal_code": 12240,
+  "couriers": "sicepat,jne",
+  "courier_insurance": 199000,
+  "items": [
+    {
+      "name": "Shoes",
+      "description": "Black colored size 45",
+      "value": 199000,
+      "length": 30,
+      "width": 15,
+      "height": 20,
+      "weight": 200,
+      "quantity": 1
+    }
+  ]
+}
