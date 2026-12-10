@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "code": 20000000,
+  "message": "Shipping label retrieved successfully",
+  "shipping_label": {
+    "id": "69a8f0c2b49b9700925c1f10",
+    "user_id": "5f9a1c2e8b3d4a0012345678",
+    "order_id": "69946bae0b2c6f002659f21a",
+    "organization_id": "5f9a1c2e8b3d4a0012345679",
+    "template": "standard",
+    "paper_size": "10x15cm",
+    "insurance_shown": true,
+    "insurance_fee_shown": true,
+    "shipping_fee_shown": true,
+    "items_shown": true,
+    "item_description_shown": true,
+    "item_sku_shown": true,
+    "origin_phone_shown": true,
+    "origin_address_shown": true,
+    "receiver_phone_shown": true,
+    "receiver_address_shown": true,
+    "censor_receiver_name": true,
+    "file_url": "<<FILE_URL>>",
+    "created_at": "2026-01-01T00:00:00.000Z",
+    "updated_at": "2026-01-01T00:00:00.000Z"
+  }
+}

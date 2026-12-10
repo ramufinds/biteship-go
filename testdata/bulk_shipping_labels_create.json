@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "code": 20200000,
+  "message": "Bulk shipping labels generation initiated successfully",
+  "bulk_label": {
+    "id": "69ae6df7b49b9700925c2229",
+    "user_id": "5f9a1c2e8b3d4a0012345678",
+    "organization_id": "5f9a1c2e8b3d4a0012345679",
+    "status": "pending",
+    "order_ids": ["69946bae0b2c6f002659f21a", "69946bae0b2c6f002659f21b", "69946bae0b2c6f002659f21c"],
+    "settings": {
+      "paper_size": "10x15cm",
+      "template": "standard",
+      "insurance_shown": true,
+      "insurance_fee_shown": true,
+      "shipping_fee_shown": true,
+      "items_shown": true,
+      "item_description_shown": true,
+      "item_sku_shown": true,
+      "origin_phone_shown": true,
+      "origin_address_shown": true,
+      "receiver_phone_shown": true,
+      "receiver_address_shown": true,
+      "censor_receiver_name": true
+    },
+    "file_url": null,
+    "error_message": null,
+    "processed_count": 0,
+    "order_count": 3,
+    "created_at": "2026-01-01T00:00:00.000Z",
+    "updated_at": "2026-01-01T00:00:00.000Z"
+  }
+}
