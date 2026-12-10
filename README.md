@@ -1,7 +1,5 @@
 # biteship-go
 
-[![CI](https://github.com/ramufinds/biteship-go/actions/workflows/ci.yml/badge.svg)](https://github.com/ramufinds/biteship-go/actions/workflows/ci.yml)
-
 Unofficial Go client for the [Biteship API](https://biteship.com/en/docs/api): shipping rates, orders, draft orders, tracking, shipping labels, saved locations and webhooks for Indonesian couriers.
 
 - A method for every documented endpoint, with typed requests, responses and error codes.
