@@ -1,0 +1,43 @@
+# Go build and test output
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+/bin/
+/dist/
+
+# local workspace and vendored deps, a library shouldn't ship either
+go.work
+go.work.sum
+/vendor/
+
+# secrets, the sandbox key lives here when testing locally
+.env
+.env.*
+
+# editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# AI tool configs: AGENTS.md is the only shared instruction file,
+# everything below is personal to whoever is running the tool
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.codex/
+.cursor/
+.cursorrules
+.gemini/
+GEMINI.md
+.windsurf/
+.windsurfrules
+.aider*
+.continue/
+.github/copilot-instructions.md
